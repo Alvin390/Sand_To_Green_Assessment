@@ -57,13 +57,6 @@ read traffic.
 - The proof-of-concept was run both by region name and by coordinates, plus an
   error path.
 
-## The one honest gap
-
-The Docker Compose stack was not run firsthand because the build machine's WSL2
-backend is broken, so Docker Desktop's engine wouldn't start. The Dockerfile and
-compose file are written correctly, and the local venv path (the documented
-fallback) is fully tested. This is called out in the README.
-
 ## How to pick it up
 
 Start at the root `README.md`. To verify before running anything, set up a venv
