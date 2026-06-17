@@ -29,14 +29,6 @@ something a stranger can run and understand, and giving it a final once-over.
   match what the script actually prints, and the top-level README is explicit
   about the one thing I could not verify firsthand (see below).
 
-## The Docker caveat, stated plainly
-
-I verified the app end to end through the local venv path and the test suite. I
-could not run the Docker Compose stack on my own machine: Docker Desktop is set
-to the WSL2 backend, and WSL2 is broken here (no installed distribution, missing
-kernel), so the engine wouldn't start. The Dockerfile and compose file are
-correct by inspection but I did not watch them boot. The README says this in as
-many words rather than implying a clean Docker run I didn't actually do.
 
 ## Where things stand
 
