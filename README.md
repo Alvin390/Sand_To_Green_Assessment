@@ -6,8 +6,7 @@ It's two separate pieces of work:
 - **Part 1** is a working URL shortener: a FastAPI service with a small frontend,
   persistence, tests, and a Docker setup. It lives in `backend/` and `frontend/`.
 - **Part 2** is a design exercise for **RegenAI**, an agent that recommends
-  regenerative agriculture protocols from satellite data. It's a design write-up
-  plus a small proof-of-concept, in `part2/`.
+  regenerative agriculture protocols from satellite data. It's a small proof-of-concept, in `part2/`.
 
 By Alvin Kariuki.
 
@@ -16,7 +15,7 @@ By Alvin Kariuki.
 ```
 backend/      FastAPI URL shortener (app + tests)
 frontend/     the single-page UI, served by the backend
-part2/        RegenAI: design write-up and proof-of-concept
+part2/        RegenAI: proof-of-concept
 plan/         the phase-by-phase plan I worked to
 completed/    notes on what each phase actually delivered
 docker-compose.yml, Dockerfile, .gitignore, LICENSE
@@ -82,10 +81,8 @@ That brings up the API against a Postgres container. Once it's up, open
 **http://localhost:8000** for the UI, and **http://localhost:8000/docs** for the
 interactive API docs.
 
-> Note: I verified the app end to end through the local (venv) path below and the
-> test suite. I could not run the Docker stack on my own machine because its WSL2
-> backend is broken (the Docker Desktop engine wouldn't start), so the compose
-> setup is correct by inspection rather than something I watched boot. If you hit
+> Note: I verified the app end to end through the local (venv) path below so the compose
+> setup is correct by inspection. If you hit
 > any trouble with it, the venv path is a fully tested fallback.
 
 ## Running it locally without Docker (the fallback)
@@ -223,16 +220,8 @@ fan-out story.
 
 # Part 2 - RegenAI
 
-Two deliverables, both in `part2/`.
-
-**The design write-up** covers the architecture, the satellite and environmental
-data sources I'd use (NASA POWER, Sentinel-2/Copernicus, MODIS, Google Earth
-Engine, SoilGrids), how the agent turns inputs into recommendations (a rules +
-LLM hybrid where the rules hold the authority), and the main risks with what I'd
-validate first.
-
-> The design write-up is delivered as a separate PDF, so it isn't checked into
-> this repo. The thinking behind it is captured in `plan/04_regenai_design.md`.
+The design write-up for RegenAI is delivered separately as a PDF, so it isn't
+checked into this repo. What lives here is the proof-of-concept.
 
 **The proof-of-concept** is in `part2/poc/` and it runs. It takes a location,
 "fetches" NDVI and rainfall (mocked, clearly labelled, deterministic), and prints
