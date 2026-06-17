@@ -48,6 +48,7 @@ python -m venv venv
 # activate it
 source venv/bin/activate        # macOS / Linux
 venv\Scripts\Activate.ps1       # Windows PowerShell
+venv\Scripts\activate.bat       # Windows cmd
 
 pip install -r backend/requirements.txt
 ```
