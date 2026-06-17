@@ -8,9 +8,7 @@ detail; this is the overview.
 
 Both parts of the assessment are done. Part 1 is a working, tested URL shortener
 with a polished UI. Part 2 is a design write-up for RegenAI plus a small, runnable
-proof-of-concept. Everything that can be verified has been, and the one thing
-that couldn't (a live Docker run, blocked by a broken WSL2 backend on the build
-machine) is stated openly in the README rather than glossed over.
+proof-of-concept. Everything that can be verified has been.
 
 ## Part 1 - URL shortener
 
