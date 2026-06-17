@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite3
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+
+# Node, in case any frontend tooling ever shows up
+node_modules/
+
+# My own working materials, not part of the submission
+SUPER_PROMPT.txt
+assessment.md
+
+# Part 2 write-up is submitted separately as a PDF, so it stays out of the repo.
+# The plan that produced it (plan/04_regenai_design.md) is kept.
+part2/DESIGN.md
