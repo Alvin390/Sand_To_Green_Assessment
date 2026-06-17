@@ -228,10 +228,17 @@ checked into this repo. What lives here is the proof-of-concept.
 "fetches" NDVI and rainfall (mocked, clearly labelled, deterministic), and prints
 a short list of interventions with justifications tied to the numbers.
 
+It needs nothing installed. The script is standard library only, so plain Python
+runs it - no venv, no `pip install`. Run it from the repo root with the path:
+
 ```bash
 python part2/poc/regenai.py --region Nairobi
 python part2/poc/regenai.py --lat -1.29 --lon 36.82
 ```
+
+Or `cd part2/poc` first and drop the path (`python regenai.py --region Nairobi`).
+Either way works; just make sure the path matches where you're running from. The
+tests are the one thing that needs pytest from the venv: `python -m pytest part2/poc`.
 
 Its own README in `part2/poc/` explains the structure, how to run the tests, and
 what I'd build next.
