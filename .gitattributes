@@ -1,0 +1,12 @@
+# Normalize line endings to LF in the repo so the history is consistent
+# regardless of who clones it or on which OS.
+* text=auto eol=lf
+
+# Binary assets should never be touched.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
